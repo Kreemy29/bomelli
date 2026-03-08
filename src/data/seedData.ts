@@ -1,0 +1,142 @@
+import type { BrandDNA, SavedPost, CalendarPost } from '../types';
+
+export const defaultBrandDNA: BrandDNA = {
+  brand_name: 'Selma Coffee',
+  sector: 'Café',
+  description: 'Specialty coffee shop fi Lac 2, ambiance cozy w chaleureuse. Clientèle jeunes urbains w freelancers. On fait les meilleurs lattés de Tunis avec des grains torréfiés localement. Décor bois w plantes, musique lo-fi, wifi rapide.',
+  tone: 'Warm & Familial',
+  audience: ['Jeunes 18-25', 'Adultes 25-40'],
+  language_style: 'Mélange (Francarabe)',
+  visual_style: 'Warm & cozy, earth tones, natural wood, plant-filled interior, soft lighting',
+  colors: ['#8B6F47', '#D4A574', '#2D5016'],
+  logo: null,
+  logo_description: '',
+  avoid: 'corporate language, stock photo feel, aggressive promos',
+  tunisian_context: 'Mediterranean culture, Arabic-French mix, Ramadan awareness',
+};
+
+export const seedSavedPosts: SavedPost[] = [
+  {
+    id: 'sp1',
+    type: 'image',
+    imageUrl: 'https://picsum.photos/seed/coffee-latte/800/800',
+    caption: 'Sbah el kheir Tunis ☀️ Rien de mieux qu\'un latte art pour bien commencer la journée.\nPassez nous voir à Lac 2! 📍\n#SelmaCoffee #TunisCafe #SpecialtyCoffee',
+    format: '1:1',
+    contentType: 'Ambiance',
+    date: '2026-03-06',
+    platform: ['instagram'],
+    isDraft: false,
+  },
+  {
+    id: 'sp2',
+    type: 'image',
+    imageUrl: 'https://picsum.photos/seed/croissant-pastry/800/800',
+    caption: 'Notre nouveau croissant aux amandes 🥐✨ Fait maison chaque matin, disponible dès 8h.\nVenez goûter avant qu\'il en reste plus!\n#FaitMaison #PâtisserieArtisanale',
+    format: '1:1',
+    contentType: 'Produit',
+    date: '2026-03-05',
+    platform: ['instagram', 'facebook'],
+    isDraft: false,
+  },
+  {
+    id: 'sp3',
+    type: 'image',
+    imageUrl: 'https://picsum.photos/seed/cozy-interior/800/1000',
+    caption: 'Coin lecture prêt pour ta pause de l\'après-midi 📚☕\nLe calme qu\'il te faut, au cœur de Lac 2.\n#CozyVibes #CoffeeShopTunis',
+    format: '1:1',
+    contentType: 'Ambiance',
+    date: '2026-03-04',
+    platform: ['instagram'],
+    isDraft: false,
+  },
+  {
+    id: 'sp4',
+    type: 'video',
+    imageUrl: 'https://picsum.photos/seed/coffee-pour/800/800',
+    caption: 'L\'art du pour-over ☕ 60 secondes de pure magie.\nChaque tasse est préparée avec amour.\n#PourOver #CoffeeArt',
+    format: '9:16',
+    contentType: 'Behind-the-scenes',
+    date: '2026-03-03',
+    platform: ['instagram', 'tiktok'],
+    isDraft: false,
+  },
+  {
+    id: 'sp5',
+    type: 'image',
+    imageUrl: 'https://picsum.photos/seed/weekend-brunch/800/800',
+    caption: '🌿 Brunch du weekend — pancakes, avocado toast w fresh juice.\nRéservez votre table, ça part vite!\n#BrunchTunis #WeekendVibes',
+    format: '1:1',
+    contentType: 'Promotion',
+    date: '2026-03-02',
+    platform: ['instagram', 'facebook'],
+    isDraft: false,
+  },
+  {
+    id: 'sp6',
+    type: 'image',
+    imageUrl: 'https://picsum.photos/seed/iced-drink/800/800',
+    caption: 'Iced matcha latte 🍵 Nouveau sur le menu!\nLe goût du Japon fi Lac 2 😄\n#MatchaLatte #NewOnTheMenu',
+    format: '1:1',
+    contentType: 'Produit',
+    date: '2026-03-01',
+    platform: ['instagram'],
+    isDraft: false,
+  },
+  {
+    id: 'sp7',
+    type: 'image',
+    imageUrl: 'https://picsum.photos/seed/team-barista/800/800',
+    caption: 'L\'équipe Selma vous souhaite une belle semaine 🤎\nOn vous attend avec le sourire!\n#TeamSelma #CoffeeFamily',
+    format: '1:1',
+    contentType: 'Behind-the-scenes',
+    date: '2026-02-28',
+    platform: ['instagram', 'facebook'],
+    isDraft: false,
+  },
+  {
+    id: 'sp8',
+    type: 'image',
+    imageUrl: 'https://picsum.photos/seed/coffee-beans/800/800',
+    caption: 'Nos grains arrivent de Colombie 🇨🇴 torréfiés ici à Tunis.\nDu grain à la tasse, tout est fait avec passion.\n#SingleOrigin #FreshlyRoasted',
+    format: '1:1',
+    contentType: 'Saisonnier',
+    date: '2026-02-27',
+    platform: ['instagram'],
+    isDraft: true,
+  },
+];
+
+export function generateDefaultCalendar(sector: string): CalendarPost[] {
+  const templates: Record<string, CalendarPost[]> = {
+    'Café': [
+      { id: 'cal1', day: 0, time: '08:30', contentType: 'Ambiance', brief: 'Photo ambiance lundi matin — café & calme', status: 'à-créer' },
+      { id: 'cal2', day: 1, time: '12:00', contentType: 'Produit', brief: 'Nouveau produit de la semaine', status: 'à-créer' },
+      { id: 'cal3', day: 2, time: '19:00', contentType: 'Ambiance', brief: 'Atmosphère du mercredi soir — cozy vibes', status: 'à-créer' },
+      { id: 'cal4', day: 3, time: '11:30', contentType: 'Éducatif', brief: 'Comment on prépare notre latte art', status: 'à-créer' },
+      { id: 'cal5', day: 4, time: '17:00', contentType: 'Promotion', brief: 'Offre weekend — brunch special', status: 'à-créer' },
+      { id: 'cal6', day: 5, time: '10:00', contentType: 'Coulisses', brief: 'Préparation du samedi — behind the scenes', status: 'à-créer' },
+      { id: 'cal7', day: 6, time: '09:00', contentType: 'Ambiance', brief: 'Sunday slow coffee — détente du dimanche', status: 'à-créer' },
+    ],
+    'Restaurant': [
+      { id: 'cal1', day: 0, time: '12:00', contentType: 'Produit', brief: 'Photo du plat du jour', status: 'à-créer' },
+      { id: 'cal2', day: 1, time: '18:00', contentType: 'Coulisses', brief: 'Préparation en cuisine', status: 'à-créer' },
+      { id: 'cal3', day: 2, time: '19:00', contentType: 'Ambiance', brief: 'Atmosphère du mercredi soir', status: 'à-créer' },
+      { id: 'cal4', day: 3, time: '12:30', contentType: 'Produit', brief: 'Spécialité du chef', status: 'à-créer' },
+      { id: 'cal5', day: 4, time: '11:30', contentType: 'Promotion', brief: 'Offre weekend', status: 'à-créer' },
+      { id: 'cal6', day: 5, time: '19:30', contentType: 'Ambiance', brief: 'Samedi soir au restaurant', status: 'à-créer' },
+      { id: 'cal7', day: 6, time: '10:00', contentType: 'Coulisses', brief: 'Préparation de la semaine', status: 'à-créer' },
+    ],
+  };
+
+  const defaultTemplate: CalendarPost[] = [
+    { id: 'cal1', day: 0, time: '10:00', contentType: 'Produit', brief: 'Produit phare de la semaine', status: 'à-créer' },
+    { id: 'cal2', day: 1, time: '12:00', contentType: 'Éducatif', brief: 'Conseil ou astuce pour vos clients', status: 'à-créer' },
+    { id: 'cal3', day: 2, time: '18:00', contentType: 'Ambiance', brief: 'Ambiance mi-semaine', status: 'à-créer' },
+    { id: 'cal4', day: 3, time: '14:00', contentType: 'Coulisses', brief: 'Behind the scenes', status: 'à-créer' },
+    { id: 'cal5', day: 4, time: '11:00', contentType: 'Promotion', brief: 'Offre spéciale weekend', status: 'à-créer' },
+    { id: 'cal6', day: 5, time: '10:00', contentType: 'Produit', brief: 'Nouveau produit ou service', status: 'à-créer' },
+    { id: 'cal7', day: 6, time: '09:00', contentType: 'Ambiance', brief: 'Vibes du dimanche', status: 'à-créer' },
+  ];
+
+  return templates[sector] || defaultTemplate;
+}
